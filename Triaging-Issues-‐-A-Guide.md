@@ -4,7 +4,7 @@ That's great! Thanks for helping out. Let's talk about how to evaluate new issue
 
 > For non-native English speakers: We use the word 'triage', as used in World War 1 and beyond. It means to evaluate something/someone (wounded) to understand the problem and prioritize a resolution (surgery). It is used heavily in the medical field, but also used for stuff like customer support requests, or in any other situation where work needs evaluating and prioritizing.
 
-## MOST IMPORTANT: Everyone needs to be professional and friendly
+## MOST IMPORTANT: Everyone needs to be professional and courteous
 
 By *everyone*, I mean everyone - you should be very professional and courteous, but we also have a [code of conduct](https://github.com/beekeeper-studio/beekeeper-studio/blob/master/code_of_conduct.md). This is for everyone.
 
