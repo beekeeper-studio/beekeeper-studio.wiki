@@ -14,6 +14,14 @@ As a member of the Beekeeper Studio team you have more responsibilities than oth
 
 If a community member is acting against the code of conduct, if you are comfortable you can ask them to correct their behavior. Probably it's better to contact Matthew and he will do it. Negative and discriminating conduct can come in many forms. We will not take it. I'm happy to ban people, even if they're a big shot CEO.
 
+## Workflow
+
+- Look for all issues without a `label`. Triage these first. They are your 'new issues'
+- Look for all issues with a `needs more info` label. Did the user provide more information? Follow up, but close after a month of no response.
+- Look through existing bugs and features, can some be closed?
+
+
+
 ## New Issues
 
 When someone opens an issue on the Beekeeper Studio repository they *should* use one of the [issue templates](https://github.com/beekeeper-studio/beekeeper-studio/issues/new/choose), which means it will be a `BUG`, `FEATURE`, or `QUESTION`. Let's talk about how to handle each of these in turn.
@@ -24,7 +32,9 @@ When a bug or feature looks legitimate, you should apply the `accepted` label, a
 
 Bugs are bad. If someone reports a serious bug we want to work on it right away. However many bugs are not serious, or maybe not even bugs at all, but opinions on how stuff should work, feature requests in disguise, or sometimes dozens of small requests.
 
-**Your job**: Figure out if it's a real bug, how to replicate it, and whether it should be worked on immediately or not.
+**Your job: Figure out if it's a real bug, how to replicate it, and whether it should be worked on immediately or not.**
+
+Feel free to rewrite the title to make it more clear.
 
 #### What we need for all real bugs:
 
@@ -43,10 +53,32 @@ Bugs are bad. If someone reports a serious bug we want to work on it right away.
 
 Feature requests are amazing! Through these requests we get a great sense of what the community needs, or what they are frustrated about when using the app. Unfortunately, not all feature issues are created equal, some are really bugs in disguise, others are just questions, some are TOO GOOD and contain many feature requests.
 
-**Your Job**: Make sure it is a single feature request. Get a clear, written understanding of *why* the user needs the feature (what problem are they trying to solve?). If a feature runs against the principles of the app - it's also your job to mark the feature as `won't fix`.
+**Your Job: Make sure it is a single feature request. Get a clear, written understanding of *why* the user needs the feature (what problem are they trying to solve?). If a feature runs against the principles of the app - it's also your job to mark the feature as `won't fix`.**
 
+#### What we need for feature requests
 
+- What the user is trying to accomplish
+- Why they want to do it
+- What they think will solve their problem (this is usually the only thing they talk about initially)
+- A screenshot, mock-up, or other visual thing to illustrate what they'd like.
 
+When you have what you need, mark the feature as `accepted` and add the `enhancement` label. If we won't do it, close the issue and add the `won't fix` label. If if's a duplicate, link to the duplicate issue and close it.
 
+Always say something nice when closing an issue to explain it to the user. They might not agree with you, but it's always good to explain what you are doing and why.
+
+Feel free to rewrite the title to make it more clear.
+
+#### Well triaged feature examples
+
+These are harder than bug requests. Some are really obvious, some are not. There's a lot of personal judgement here.
+
+- [A simple feature request](https://github.com/beekeeper-studio/beekeeper-studio/issues/1257)
+- [This is really a bug report](https://github.com/beekeeper-studio/beekeeper-studio/issues/1259)
+- [Closing an issue nicely](https://github.com/beekeeper-studio/beekeeper-studio/issues/179)
+- [Closing an issue nicely](https://github.com/beekeeper-studio/beekeeper-studio/issues/1497)
+
+### QUESTION Triage
+
+This is easier. If it's a real question, answer it, and close the issue. If really a bug or feature, feel free to rewrite the title.
 
 
