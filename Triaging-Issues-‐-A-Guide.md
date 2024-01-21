@@ -2,13 +2,23 @@ Oh hi, if you're reading this and you're not [Matthew](https://github.com/rathbo
 
 That's great! Thanks for helping out. Let's talk about how to evaluate new issues.
 
+> For non-native English speakers: We use the word 'triage', as used in World War 1 and beyond. It means to evaluate something/someone (wounded) to understand the problem and prioritize a resolution (surgery). It is used heavily in the medical field, but also used for stuff like customer support requests, or in any other situation where work needs evaluating and prioritizing.
+
+## MOST IMPORTANT: Everyone needs to be professional and friendly
+
+By *everyone*, I mean everyone - you should be very professional and courteous, but we also have a [code of conduct](https://github.com/beekeeper-studio/beekeeper-studio/blob/master/code_of_conduct.md). This is for everyone.
+
+As a member of the Beekeeper Studio team you have more responsibilities than other community members. You are not only abiding by the code of conduct, but representing the project, and the company. You should be friendly and helpful, even when you are frustrated or annoyed.
+
+If a community member is acting against the code of conduct, if you are comfortable you can ask them to correct their behavior. Probably it's better to contact Matthew and he will do it. Negative and discriminating conduct can come in many forms. We will not take it. I'm happy to ban people, even if they're a big shot CEO.
+
 ## New Issues
 
 When someone opens an issue on the Beekeeper Studio repository they *should* use one of the [issue templates](https://github.com/beekeeper-studio/beekeeper-studio/issues/new/choose), which means it will be a `BUG`, `FEATURE`, or `QUESTION`. Let's talk about how to handle each of these in turn.
 
 When a bug or feature looks legitimate, you should apply the `accepted` label, and either the `bug` or `enhancement` labels. If you asked for more information from the user, apply the `need more info` label.
 
-### Triaging new Bugs
+### BUG triage
 
 Bugs are bad. If someone reports a serious bug we want to work on it right away. However many bugs are not serious, or maybe not even bugs at all, but opinions on how stuff should work, feature requests in disguise, or sometimes dozens of small requests.
 
@@ -21,13 +31,17 @@ Bugs are bad. If someone reports a serious bug we want to work on it right away.
 - A way to reliably replicate the bug. This can be a set of instructions (click this, click that), or some SQL to run to create specific data, or set things up.
 - Some indication of severity, this might not be provided by the user, you might have to decide this.
 
-##### Some good bug examples
+#### Well triaged bug examples
 - [This SQL generation bug for PSQL 15](https://github.com/beekeeper-studio/beekeeper-studio/issues/1612)
 - [Interval sorting](https://github.com/beekeeper-studio/beekeeper-studio/issues/1466) - All information was provided here without any help from the BKS team, great user
 - [Unable to type in app after closing a tab](https://github.com/beekeeper-studio/beekeeper-studio/issues/875) - This is a great example of following up with a user to get instructions
 - [Binary data display](https://github.com/beekeeper-studio/beekeeper-studio/issues/1155) - after some back and forth the user provided code examples, expectations on what they wanted, and a use case.
 
+### FEATURE triage
 
+Feature requests are amazing! Through these requests we get a great sense of what the community needs, or what they are frustrated about when using the app. Unfortunately, not all feature issues are created equal, some are really bugs in disguise, others are just questions, some are TOO GOOD and contain many feature requests.
+
+**Your Job**: Make sure it is a single feature request. Get a clear, written understanding of *why* the user needs the feature (what problem are they trying to solve?). If a feature runs against the principles of the app - it's also your job to mark the feature as `won't fix`.
 
 
 
