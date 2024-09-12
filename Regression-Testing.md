@@ -15,6 +15,7 @@
   - [ ] JSON modal
   - [ ] add row
   - [ ] delete row
+  - [ ] duplicate row
   - [ ] set fields as NULL
   - [ ] reset changes
   #### Display
@@ -28,7 +29,8 @@
   - [ ] pagination
   - [ ] Tabulator
     - [ ] order by columns
-    - [ ] select rows to copy/whatever
+    - [ ] select cells/rows/columns to copy/whatever
+      - [ ] editing/pasting into a non-editable cell should fail
     - [ ] resize columns to:
       - [ ] Match
       - [ ] fit content
