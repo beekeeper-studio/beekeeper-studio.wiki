@@ -1,12 +1,12 @@
 ## Basic App
 
 ### Create Connection
-  - sockets
-  - test connection button
-  - save
-  - update
-  - color code
-  - SSL
+  [] sockets  
+  [] test connection button  
+  [] save  
+  [] update  
+  [] color code  
+  [] SSL  
 
 ### View Data
   #### Keys
