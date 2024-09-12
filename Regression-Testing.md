@@ -1,5 +1,3 @@
-# Regression Test Script
-
 ## Basic App
 
 ### Create Connection
