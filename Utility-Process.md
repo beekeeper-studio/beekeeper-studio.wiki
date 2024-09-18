@@ -1,11 +1,11 @@
 # Overview
-* The utility process acts like a server for beekeeper, and will eventually have all native node modules within it.
+* The utility process acts like a server for Beekeeper, and has all native node modules within it.
 * All interaction with the utility process from the frontend is done through the `UtilityConnection`, which is available globally through a Vue plugin. In Vue files you can access it through `this.$util`, in other JavaScript and TypeScript files, it can be accessed by importing vue and access the object on the prototype: `Vue.prototype.$util`.
 * All communication with the utility process is done through a `MessageChannel`, with every renderer process getting its own channel that sends to the same utility process.
 # Utility Process
-* This process is started when the main process starts up, in `apps/studio/src/background.ts`. The main file is `apps/studio/src/utility.ts`, but this is just general code for hooking up handlers, managing replies (for errors and returns), and for initializing state for any renderer processes that are spawned (one for each window).
+* This process is started when the main process starts up, in `apps/studio/src-commercial/entrypoints/main.ts`. The entrypoint for the utility process is `apps/studio/src-commercial/entrypoints/utility.ts`, but this is just general code for hooking up handlers, managing replies (for errors and returns), and for initializing state for any renderer processes that are spawned (one for each window).
 	## Handlers
-	* All handlers are found in `apps/studio/src/handlers`, they include an interface for typechecking, and an object that implements that interface. Both are exported, with the interface being used in `handlers.ts` for the main object type, and the handlers object being used in `utility.ts` to create the final handlers object.
+	* All handlers are found in `apps/studio/src/handlers/` and `apps/studio/src-commercial/backend/handlers` (the only difference being the licensing of the file), they include an interface for typechecking, and an object that implements that interface. Both are exported, with the interface being used in `handlers.ts` for the main object type, and the handlers object being used in `utility.ts` to create the final handlers object.
 	* This is where most of the utility process code is. Handlers are split into several different files for convention and ease of navigation (hopefully), with each section having a prefix (eg. connection handlers all start with `conn/`, so to create a connection you send a request to the `conn/create` handler)
 	* All handlers take a single object as a parameter, which is then destructured (eg. `async function({ id }: { id: string })`). The `sId` (state id) is added to every argument object, so if it is needed in a handler, you can just add it to the destructured arguments.
 	* Anything returned from the handler will be sent back to the frontend.
